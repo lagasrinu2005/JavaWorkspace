@@ -1,0 +1,15 @@
+package com.javaintro;
+
+public class typeconversion {
+
+	public static void main(String[] args) {
+		{
+			byte b=125;
+			int a=12;
+			byte k = 9;
+			System.out.println(k);
+		}
+
+	}
+
+}

@@ -1,0 +1,10 @@
+package com.javaintro;
+
+public class typepromotion {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}
